@@ -1,0 +1,3 @@
+[submodule "libs/dayjs"]
+	path = libs/dayjs
+	url = https://github.com/iamkun/dayjs.git
